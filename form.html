@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ライバー応募フォーム</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html">Live Office</a><nav><a href="index.html">HOME</a><a href="faq.html">FAQ</a><a href="form.html">ライバー応募</a><a href="privacy.html">プライバシー</a><a href="contact.html">お問い合わせ</a></nav></div></header>
+<main class="container"><h2>ライバー応募フォーム</h2><form id="f" class="form-grid" novalidate>
+<label>氏名<input name="name" required></label><div class="error" id="e-name">氏名を入力してください</div>
+<label>生年月日<input type="date" name="dob" required></label>
+<label>性別<select name="gender"><option>未選択</option><option>女性</option><option>男性</option><option>その他</option></select></label>
+<label>住所<input name="address"></label>
+<label>電話番号<input name="tel" pattern="^[0-9\-+]+$"></label>
+<label>メールアドレス<input type="email" name="email" required></label><div class="error" id="e-email">正しいメールアドレスを入力してください</div>
+<label>配信経験<select name="exp"><option>なし</option><option>あり</option></select></label>
+<label>配信アプリ<input name="app" placeholder="例: 17LIVE, Pococha"></label>
+<label>自己PR<textarea name="pr" rows="4"></textarea></label>
+<button class="btn" type="submit">送信（サンプル: メール送信はモック）</button>
+<div id="ok" style="display:none;color:#0a66ff;margin-top:8px">送信内容を確認しました（サンプル）</div>
+</form></main>
+<footer>© Live Office Sample</footer>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();let ok=true;const fd=new FormData(e.target);if(!fd.get('name')){document.getElementById('e-name').style.display='block';ok=false}else document.getElementById('e-name').style.display='none';const email=fd.get('email');if(!email||!email.includes('@')){document.getElementById('e-email').style.display='block';ok=false}else document.getElementById('e-email').style.display='none';if(ok)document.getElementById('ok').style.display='block'})</script>
+</body></html>

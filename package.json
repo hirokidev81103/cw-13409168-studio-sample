@@ -1,0 +1,9 @@
+{
+  "name": "cw-13409168-studio-sample",
+  "version": "1.0.0",
+  "description": "CW 13409168 STUDIO responsive sample",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "type": "commonjs"
+}
